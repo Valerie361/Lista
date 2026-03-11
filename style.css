@@ -1,0 +1,47 @@
+*{
+    font-family: Arial, sans-serif;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin: 10px;
+    font-family:  Arial, sans-serif;
+
+    animation: colorFondo 6s infinite alternate;
+}
+.input{
+    background-color: rgb(255, 245, 245);
+    border: none;
+    border-radius: 10px;
+    padding: 15px;
+}
+.boton{
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(255, 231, 195);
+    padding: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.boton:hover{
+    background-color: rgb(255, 210, 160);
+}
+p{
+    background-color: rgb(255, 245, 245);
+    padding: 5px 20px;
+    border-radius: 10px;
+    width: 45px;
+    display: flex;
+    justify-content: center;
+    margin: 5px;
+}
+@keyframes colorFondo{
+    from{
+        background-color: rgb(255, 198, 211);
+    }
+    to{
+        background-color: rgb(239, 190, 162);
+    }
+}
