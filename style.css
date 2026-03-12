@@ -37,6 +37,13 @@ p{
     justify-content: center;
     margin: 5px;
 }
+.elemento{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
 @keyframes colorFondo{
     from{
         background-color: rgb(255, 198, 211);

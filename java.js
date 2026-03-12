@@ -7,31 +7,27 @@ function ejecutar() {
         alert("Error: no se puede agregar a la lista un valor vacío");
         return;
     } 
-    else if (!isNaN(texto.value)) {
-        alert("Error: no se pueden agregar números");
-        return;
-    } 
     else {
-        const newparrafo = document.createElement("p");
-        newparrafo.textContent = texto.value;
+        const contenedor = document.createElement("div")
+        contenedor.className= "elemento"
+        lista.appendChild(contenedor)
 
-        alert(texto.value);
 
-        lista.appendChild(newparrafo);
+        const newparrafo = document.createElement("p"); 
+        newparrafo.textContent= texto.value
+        contenedor.appendChild(newparrafo)
+
+
+        const btneliminar = document.createElement("button")
+        btneliminar.textContent="eliminar"
+        contenedor.appendChild(btneliminar)
+        // primero crear, luego buscar elemento, donde se agrega el elemento
+
+        function eliminar(){
+            contenedor.remove()
+        // elimina contenedor
+        }
+        btneliminar.addEventListener("click",eliminar)
+        // que al dar click al boton eliminar dentro del contenedor llama la funcion
     }
-}
-function ejecutar2(){
-    const contenedor = document.createElement("div")
-    contenedor.className= "elemento"
-
-    lista.appendChild(contenedor)
-
-    const nuevoParrafo = document.createElement("P")
-    nuevoParrafo.textContent = "hola mundo"
-    contenedor.appendChild(nuevoParrafo)
-}
-
-function ejecutar3(){
-    const valor = texto.value
-    boton.innerText = valor
 }
